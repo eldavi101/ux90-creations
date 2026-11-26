@@ -1,42 +1,10 @@
-<!-- UX90 Creations Digital Agency Workspace Instructions -->
+# UX90 Creations
 
-## Project Overview
-UX90 Creations - Professional digital agency offering:
-- Web Development (Next.js, React, WordPress)
-- Mobile Applications (React Native, Flutter)
-- Desktop Applications (Electron)
-- SEO & Digital Marketing Services
-- UX/UI Design & Branding
+This bilingual GitHub Pages site runs on plain HTML, shared CSS and vanilla JavaScript with no build step. Reuse the existing class names and shared navigation and footer.
 
-## Development Guidelines
-- Use modern tech stack: Next.js 14, TypeScript, Tailwind CSS
-- Implement responsive design for all devices
-- Follow accessibility standards (WCAG 2.1)
-- Optimize for Core Web Vitals and SEO
-- Use component-based architecture
-- Implement modern UI/UX patterns
-
-## Project Structure
-- `/components` - Reusable React components
-- `/pages` - Next.js pages and API routes
-- `/styles` - Global styles and Tailwind config
-- `/public` - Static assets (images, icons)
-- `/lib` - Utility functions and configurations
-- `/content` - Portfolio and service content
-
-## Key Features to Implement
-- Hero section with call-to-action
-- Services showcase with detailed pages
-- Portfolio/case studies gallery
-- Client testimonials
-- Contact forms with validation
-- SEO optimization throughout
-- Loading animations and smooth transitions
-- Dark/light theme support
-
-## Branding Guidelines
-- Professional, modern design aesthetic
-- Tech-focused color scheme (blues, purples, greens)
-- Clean typography (Inter, Roboto, or similar)
-- Consistent spacing and layout grid
-- Subtle animations and micro-interactions
+- Write for owners starting a small business in Hialeah, Miami or Miami-Dade. Use short, plain sentences and natural Latin American Spanish with tú. Explain SEO as helping people find a business in search.
+- Offer three launch services: a bilingual, mobile-first website people can find on Google, Google Business Profile setup and optimization, and marketing campaigns on Google Ads or Meta. The Launch Package combines them in that order. Local SEO supports businesses that already have a website.
+- Put paired `data-en` and `data-es` only on text-only leaf elements. Initial text must match `data-en` exactly. Wrap text next to an icon or another child element in its own span because `switchLanguage` in `scripts/main.js` replaces `textContent`.
+- Use only verified claims. Never invent testimonials, ratings, client logos, counts, percentages or results. Never guarantee Google rankings or claim Google or Meta partnership. Keep example plans explicitly illustrative.
+- Do not publish prices. The free 30-minute consultation and proposal in 24–48 hours are allowed. Customers pay ad budget directly to Google or Meta, separately from UX90’s fee. Customers own their domain, website, Google profile and ad accounts.
+- Keep JSON-LD valid and free of `aggregateRating` and `review`. Match any FAQ schema to the visible English FAQ on its page.

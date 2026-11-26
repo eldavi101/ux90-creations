@@ -3,24 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Case Studies | UX90 Creations</title>
-  <meta name="description" content="Three UX90 Creations case studies covering web design, local SEO, and e-commerce improvements for Miami-Dade businesses.">
+  <title>Example Launch Plans for New Businesses | UX90 Creations</title>
+  <meta name="description" content="See illustrative launch plans for a barbershop, a home-cleaning service and a family restaurant in Miami-Dade.">
   <link rel="canonical" href="https://ux90.dev/case-studies.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ux90.dev/case-studies.html">
-  <meta property="og:title" content="Case Studies | UX90 Creations">
-  <meta property="og:description" content="Selected delivery stories with measurable outcomes across websites, SEO, and commerce.">
+  <meta property="og:title" content="Example Launch Plans for New Businesses | UX90 Creations">
+  <meta property="og:description" content="See illustrative launch plans for a barbershop, a home-cleaning service and a family restaurant in Miami-Dade.">
   <meta property="og:image" content="https://ux90.dev/images/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://ux90.dev/case-studies.html">
+  <meta name="twitter:title" content="Example Launch Plans for New Businesses | UX90 Creations">
+  <meta name="twitter:description" content="See illustrative launch plans for a barbershop, a home-cleaning service and a family restaurant in Miami-Dade.">
+  <meta name="twitter:image" content="https://ux90.dev/images/logo.png">
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles/main.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "UX90 Creations Case Studies",
+    "name": "Example Launch Plans for New Businesses",
     "url": "https://ux90.dev/case-studies.html",
-    "description": "Case studies showing UX90 Creations project outcomes in Miami-Dade.",
+    "description": "See illustrative launch plans for a barbershop, a home-cleaning service and a family restaurant in Miami-Dade.",
     "publisher": {
       "@type": "Organization",
       "name": "UX90 Creations",
@@ -30,81 +39,136 @@
   </script>
 </head>
 <body>
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Main navigation / Navegación principal">
     <div class="nav-container">
       <div class="nav-brand">
-        <a href="/"><img src="images/logo.png" alt="UX90 Creations Logo" class="brand-logo" width="60" height="60"></a>
+        <a href="index.html"><img src="images/logo.png" alt="UX90 Creations" class="brand-logo" width="60" height="60"></a>
         <div class="brand-text">
-          <h2 class="brand-name">UX90 Creations</h2>
-          <span class="brand-tagline">Digital Agency</span>
+          <h2 class="brand-name" data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h2>
+          <span class="brand-tagline" data-en="Business Launch Consulting" data-es="Consultoría para negocios nuevos">Business Launch Consulting</span>
         </div>
       </div>
+      <div class="language-switcher">
+        <button type="button" class="lang-btn active" onclick="switchLanguage('en')" data-en="EN" data-es="EN">EN</button>
+        <button type="button" class="lang-btn" onclick="switchLanguage('es')" data-en="ES" data-es="ES">ES</button>
+      </div>
       <div class="nav-menu" id="navMenu">
-        <a class="nav-link" href="index.html#services">Services</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="case-studies.html">Case Studies</a>
-        <a class="nav-link" href="index.html#contact">Contact</a>
+        <a href="index.html" class="nav-link" data-en="Home" data-es="Inicio">Home</a>
+        <a href="index.html#services" class="nav-link" data-en="Services" data-es="Servicios">Services</a>
+        <a href="index.html#process" class="nav-link" data-en="How it works" data-es="Cómo funciona">How it works</a>
+        <a href="about.html" class="nav-link" data-en="About" data-es="Nosotros">About</a>
+        <a href="index.html#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="index.html#contact" class="cta-nav" data-en="Free consultation" data-es="Consulta gratis">Free consultation</a>
       </div>
-      <div class="hamburger" id="hamburger">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu / Menú" aria-controls="navMenu" style="background: transparent; border: 0; padding: 0">
         <span></span>
         <span></span>
         <span></span>
-      </div>
+      </button>
     </div>
   </nav>
 
   <main class="container">
-    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb / Ruta de navegación">
       <ol>
-        <li><a href="/">Home</a></li>
-        <li aria-current="page">Case Studies</li>
+        <li><a href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+        <li aria-current="page" data-en="Example plans" data-es="Ejemplos de planes">Example plans</li>
       </ol>
     </nav>
 
     <section class="hero page-hero">
-      <h1>Case Studies</h1>
-      <p>Three recent delivery patterns show the kind of work UX90 Creations focuses on: clearer messaging, stronger local discovery, and interfaces that reduce friction from first click to conversion.</p>
-      <div class="page-meta">
-        <div class="page-meta-item"><i class="fas fa-chart-line"></i><span><strong>Focus:</strong> Measurable business outcomes</span></div>
-        <div class="page-meta-item"><i class="fas fa-calendar"></i><span><strong>Updated:</strong> May 7, 2026</span></div>
-      </div>
+      <h1 data-en="What a launch plan looks like" data-es="Así se ve un plan de lanzamiento">What a launch plan looks like</h1>
+      <p data-en="These are illustrative examples of how we plan a launch, not client results." data-es="Estos son ejemplos ilustrativos de cómo planificamos un lanzamiento, no resultados de clientes.">These are illustrative examples of how we plan a launch, not client results.</p>
     </section>
 
-    <section class="services">
+    <section class="services" aria-label="Example launch plans / Ejemplos de planes de lanzamiento">
       <div class="story-grid">
         <article class="story-card">
-          <span class="eyebrow">Web Design</span>
-          <h3>Local service business redesign</h3>
-          <p><strong>Challenge:</strong> A Miami-Dade service company had a slow site, weak mobile hierarchy, and inconsistent calls to action across landing pages.</p>
-          <p><strong>What changed:</strong> UX90 rebuilt the page structure, simplified the service messaging, added FAQ content, improved Core Web Vitals, and connected the site to WhatsApp and GA4 conversions.</p>
-          <p><strong>Outcome:</strong> The new site launched in under a month, mobile inquiry quality improved, and the client reported roughly 40% more qualified consultations from website traffic.</p>
+          <span class="eyebrow" data-en="Hialeah" data-es="Hialeah">Hialeah</span>
+          <h2 data-en="A new barbershop" data-es="Una barbería nueva">A new barbershop</h2>
+          <p><strong data-en="Situation:" data-es="Situación:">Situation:</strong> <span data-en="The owner is opening a neighborhood shop and wants people nearby to find it and book a haircut." data-es="El dueño está por abrir una barbería de barrio y quiere que la gente de la zona la encuentre y reserve un corte.">The owner is opening a neighborhood shop and wants people nearby to find it and book a haircut.</span></p>
+          <p><strong data-en="Weeks 1–2:" data-es="Semanas 1–2:">Weeks 1–2:</strong> <span data-en="Set up and verify the Google Business Profile first. Add hours, photos and a booking link." data-es="Primero, configura y verifica el Perfil de Empresa en Google. Agrega el horario, fotos y un enlace para reservar.">Set up and verify the Google Business Profile first. Add hours, photos and a booking link.</span></p>
+          <p><strong data-en="Weeks 3–4:" data-es="Semanas 3–4:">Weeks 3–4:</strong> <span data-en="Put the booking link on Instagram and ask customers for an honest review after their visit." data-es="Pon el enlace de reservas en Instagram y pide a los clientes una reseña sincera después de su visita.">Put the booking link on Instagram and ask customers for an honest review after their visit.</span></p>
+          <p><strong data-en="Weeks 5–8:" data-es="Semanas 5–8:">Weeks 5–8:</strong> <span data-en="Run local Facebook and Instagram ads and check which ads lead to bookings." data-es="Publica anuncios locales en Facebook e Instagram y revisa cuáles generan reservas.">Run local Facebook and Instagram ads and check which ads lead to bookings.</span></p>
+          <p><strong data-en="What we’d measure:" data-es="Qué mediríamos:">What we’d measure:</strong> <span data-en="Booking link clicks, completed bookings and calls from the profile." data-es="Clics en el enlace de reservas, citas reservadas y llamadas desde el perfil.">Booking link clicks, completed bookings and calls from the profile.</span></p>
         </article>
         <article class="story-card">
-          <span class="eyebrow">Local SEO</span>
-          <h3>Google visibility cleanup for a bilingual operator</h3>
-          <p><strong>Challenge:</strong> A Hialeah business had fragmented service messaging, weak local landing pages, and poor consistency between website content and business profile data.</p>
-          <p><strong>What changed:</strong> UX90 aligned service pages with local intent, tightened title and meta coverage, improved internal linking, and documented a repeatable bilingual content roadmap.</p>
-          <p><strong>Outcome:</strong> The business moved into stronger local positions for service-led searches and saw more calls and form submissions attributed to organic traffic within the first reporting cycle.</p>
+          <span class="eyebrow" data-en="Miami-Dade" data-es="Miami-Dade">Miami-Dade</span>
+          <h2 data-en="A home-cleaning service" data-es="Un servicio de limpieza a domicilio">A home-cleaning service</h2>
+          <p><strong data-en="Situation:" data-es="Situación:">Situation:</strong> <span data-en="The business goes to customers’ homes and has no storefront. It needs calls from people in the cities it serves." data-es="El negocio va a las casas de sus clientes y no tiene un local abierto al público. Necesita recibir llamadas de personas en las ciudades donde trabaja.">The business goes to customers’ homes and has no storefront. It needs calls from people in the cities it serves.</span></p>
+          <p><strong data-en="Weeks 1–2:" data-es="Semanas 1–2:">Weeks 1–2:</strong> <span data-en="Set up a service-area profile on Google. List the cities the business serves and keep its address off the public profile." data-es="Configura un perfil de área de servicio en Google. Indica las ciudades donde trabaja el negocio y oculta su dirección en el perfil público.">Set up a service-area profile on Google. List the cities the business serves and keep its address off the public profile.</span></p>
+          <p><strong data-en="Weeks 3–4:" data-es="Semanas 3–4:">Weeks 3–4:</strong> <span data-en="Build a website with pages for the cities the business serves. Add a quote form and set up call tracking." data-es="Crea un sitio web con páginas para las ciudades donde ofrece el servicio. Agrega un formulario para pedir cotizaciones y configura el seguimiento de llamadas.">Build a website with pages for the cities the business serves. Add a quote form and set up call tracking.</span></p>
+          <p><strong data-en="Weeks 5–8:" data-es="Semanas 5–8:">Weeks 5–8:</strong> <span data-en="Run Google Search ads and consider Google Local Services Ads if the business is eligible." data-es="Publica anuncios en las búsquedas de Google y considera los Anuncios de Servicios Locales de Google si el negocio cumple los requisitos.">Run Google Search ads and consider Google Local Services Ads if the business is eligible.</span></p>
+          <p><strong data-en="What we’d measure:" data-es="Qué mediríamos:">What we’d measure:</strong> <span data-en="Calls by source, quote requests and booked cleanings." data-es="De dónde vienen las llamadas, cuántas cotizaciones piden y cuántas limpiezas reservan.">Calls by source, quote requests and booked cleanings.</span></p>
         </article>
         <article class="story-card">
-          <span class="eyebrow">E-commerce</span>
-          <h3>Store migration with conversion cleanup</h3>
-          <p><strong>Challenge:</strong> An online catalog needed a cleaner checkout, better payment setup, and a safer migration path without losing search visibility.</p>
-          <p><strong>What changed:</strong> UX90 restructured collections, configured payments and shipping, preserved core URLs, and rebuilt key landing pages around purchase intent.</p>
-          <p><strong>Outcome:</strong> The client reported a simpler checkout flow, faster publishing operations, and stronger conversion consistency after the relaunch.</p>
+          <span class="eyebrow" data-en="Local dining" data-es="Comida local">Local dining</span>
+          <h2 data-en="A new family restaurant" data-es="Un restaurante familiar nuevo">A new family restaurant</h2>
+          <p><strong data-en="Situation:" data-es="Situación:">Situation:</strong> <span data-en="The family wants neighbors to see the menu, get directions and place an order during the opening weeks." data-es="La familia quiere que sus vecinos vean el menú, sepan cómo llegar y puedan hacer un pedido durante las primeras semanas.">The family wants neighbors to see the menu, get directions and place an order during the opening weeks.</span></p>
+          <p><strong data-en="Weeks 1–2:" data-es="Semanas 1–2:">Weeks 1–2:</strong> <span data-en="Set up the Google profile with the opening hours, menu and photos of the food and dining room." data-es="Configura el perfil en Google con el horario, el menú y fotos de la comida y del salón.">Set up the Google profile with the opening hours, menu and photos of the food and dining room.</span></p>
+          <p><strong data-en="Weeks 3–4:" data-es="Semanas 3–4:">Weeks 3–4:</strong> <span data-en="Publish a simple bilingual website with the menu and an ordering link. Start asking diners for honest reviews." data-es="Publica un sitio web sencillo en español e inglés con el menú y un enlace para hacer pedidos. Empieza a pedir reseñas sinceras a quienes visiten el restaurante.">Publish a simple bilingual website with the menu and an ordering link. Start asking diners for honest reviews.</span></p>
+          <p><strong data-en="Weeks 5–8:" data-es="Semanas 5–8:">Weeks 5–8:</strong> <span data-en="Run Facebook and Instagram ads for the opening weeks and keep inviting diners to leave a review." data-es="Publica anuncios en Facebook e Instagram durante las primeras semanas y sigue invitando a los clientes a dejar una reseña.">Run Facebook and Instagram ads for the opening weeks and keep inviting diners to leave a review.</span></p>
+          <p><strong data-en="What we’d measure:" data-es="Qué mediríamos:">What we’d measure:</strong> <span data-en="Menu views, requests for directions and clicks on the ordering link." data-es="Visitas al menú, solicitudes de indicaciones y clics en el enlace para hacer pedidos.">Menu views, requests for directions and clicks on the ordering link.</span></p>
         </article>
       </div>
+      <p class="section-top-gap" data-en="In each example, you pay the ad budget directly to Google or Meta, separately from our fee." data-es="En cada ejemplo, pagas el presupuesto de anuncios directamente a Google o Meta, por separado de nuestros honorarios.">In each example, you pay the ad budget directly to Google or Meta, separately from our fee.</p>
+    </section>
+
+    <section class="whatsapp-cta section-top-gap">
+      <h2 data-en="Let’s talk about your business" data-es="Hablemos de tu negocio">Let’s talk about your business</h2>
+      <a href="index.html#contact" class="btn-primary" data-en="Free 30-minute consultation" data-es="Consulta gratis de 30 minutos">Free 30-minute consultation</a>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <img src="images/logo.png" alt="" class="footer-logo" width="72" height="72">
+            <h3 data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h3>
+          </div>
+          <p data-en="UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns." data-es="UX90 Creations es una consultoría digital en Hialeah, Florida. Ayudamos a negocios nuevos a aparecer en Google y conseguir sus primeros clientes con un sitio web, un Perfil de Empresa en Google completo y campañas de marketing enfocadas.">UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns.</p>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Services" data-es="Servicios">Services</h4>
+          <ul>
+            <li><a href="services/web-design-miami.html" data-en="Website on Google" data-es="Sitio web en Google">Website on Google</a></li>
+            <li><a href="services/google-business-profile-miami.html" data-en="Google Business Profile" data-es="Perfil de Empresa en Google">Google Business Profile</a></li>
+            <li><a href="services/marketing-campaigns-miami.html" data-en="Marketing campaigns" data-es="Campañas de marketing">Marketing campaigns</a></li>
+            <li><a href="services/seo-miami.html" data-en="Local SEO" data-es="SEO local">Local SEO</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+          <ul class="contact-details">
+            <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+17869926153" data-en="+1 (786) 992-6153" data-es="+1 (786) 992-6153">+1 (786) 992-6153</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@ux90.dev" data-en="hello@ux90.dev" data-es="hello@ux90.dev">hello@ux90.dev</a></li>
+            <li><i class="fas fa-location-dot" aria-hidden="true"></i> <span data-en="Hialeah, Miami-Dade, FL" data-es="Hialeah, Miami-Dade, FL">Hialeah, Miami-Dade, FL</span></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Follow Us" data-es="Síguenos">Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ux90creations?igsh=eHJ0bmJnOHozdHJ3" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 UX90 Creations. All rights reserved.</p>
+        <p data-en="© 2026 UX90 Creations." data-es="© 2026 UX90 Creations.">© 2026 UX90 Creations.</p>
+        <div class="additional-links">
+          <ul>
+            <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+            <li><a href="case-studies.html" data-en="Example plans" data-es="Ejemplos de planes">Example plans</a></li>
+            <li><a href="privacy-policy.html" data-en="Privacy Policy" data-es="Política de privacidad">Privacy Policy</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="scripts/main.js" defer></script>
+  <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <script src="scripts/main.js"></script>
 </body>
 </html>

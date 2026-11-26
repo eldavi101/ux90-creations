@@ -1,26 +1,26 @@
 # UX90 Creations
 
-> Miami and Hialeah web design, SEO, and mobile app development agency.
-> Founded 2020. 50+ projects completed. Bilingual service in English and Spanish.
+> Bilingual digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a Google Business Profile and marketing campaigns.
 
 ## Services
 
-- [Web Design Miami](https://ux90.dev/services/web-design-miami.html): Custom responsive websites for local businesses. Typical projects range from $1,500 to $6,000 and include SEO setup, performance optimization, and analytics.
-- [SEO Miami](https://ux90.dev/services/seo-miami.html): Local SEO, Google Business Profile optimization, technical SEO, on-page improvements, and bilingual content strategy for Miami-Dade companies.
-- [Mobile Apps Miami](https://ux90.dev/services/mobile-apps-miami.html): iOS and Android app development with React Native, Flutter, and native workflows. MVPs commonly launch in 4 to 10 weeks.
-- [E-commerce Miami](https://ux90.dev/services/ecommerce-miami.html): Shopify and WooCommerce stores with payments, shipping, inventory, analytics, and conversion optimization.
-- [Desktop Apps Miami](https://ux90.dev/services/desktop-apps-miami.html): Cross-platform desktop software with Electron, .NET, Java, installers, auto-updates, and business system integrations.
-- [UX/UI Design Miami](https://ux90.dev/services/ux-ui-design-miami.html): User research, wireframes, testing, accessible interface design, and scalable design systems.
+- [Website on Google](https://ux90.dev/services/web-design-miami.html) — A mobile-first website in English and Spanish, built so Google can find and understand it.
+- [Google Business Profile](https://ux90.dev/services/google-business-profile-miami.html) — Help setting up or claiming a profile, verifying it and making its information complete.
+- [Marketing campaigns](https://ux90.dev/services/marketing-campaigns-miami.html) — Google Ads, Meta ads on Facebook and Instagram, or both. Includes a page for the ads, tracking for customer inquiries and a plain-language monthly report. You pay Google or Meta directly for ads, separately from our fee.
+- [Local SEO](https://ux90.dev/services/seo-miami.html) — Help for businesses with an existing website that want to be found in local Google searches.
+- [Launch Package](https://ux90.dev/#services) — Combines the three launch services in order: website, Google Business Profile, then campaign.
 
-## Trust Pages
+## Trust pages
 
-- [About UX90 Creations](https://ux90.dev/about.html): Agency story, process, operating principles, and service approach.
-- [Case Studies](https://ux90.dev/case-studies.html): Selected engagements with measurable outcomes across web, SEO, e-commerce, and product design.
-- [Privacy Policy](https://ux90.dev/privacy-policy.html): How contact submissions and client communications are handled.
+- [About UX90 Creations](https://ux90.dev/about.html) — Who we are and how we work.
+- [Example launch plans](https://ux90.dev/case-studies.html) — Illustrative plans for new businesses.
+- [Privacy Policy](https://ux90.dev/privacy-policy.html) — How we handle inquiries and website analytics.
 
 ## Contact
 
+- [Free 30-minute consultation](https://ux90.dev/#contact)
 - Email: hello@ux90.dev
 - Phone: +1 (786) 992-6153
-- Location: Hialeah, Miami-Dade, Florida, United States
-- Languages: English, Spanish
+- [WhatsApp](https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios)
+- Area: Hialeah, Miami and Miami-Dade, Florida. Remote consultations are available elsewhere.
+- Languages: English and Spanish.

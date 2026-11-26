@@ -3,33 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About UX90 Creations | Miami & Hialeah Digital Agency</title>
-  <meta name="description" content="Learn about UX90 Creations, a bilingual Miami and Hialeah digital agency focused on websites, SEO, apps, and UX/UI systems for local growth.">
+  <title>About UX90 Creations | Digital Consultancy for New Businesses in Hialeah, FL</title>
+  <meta name="description" content="Meet UX90 Creations, a bilingual Hialeah consultancy helping new businesses launch a website, a Google Business Profile and marketing campaigns.">
   <link rel="canonical" href="https://ux90.dev/about.html">
-
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ux90.dev/about.html">
-  <meta property="og:title" content="About UX90 Creations | Miami & Hialeah Digital Agency">
-  <meta property="og:description" content="Meet the team, process, and operating principles behind UX90 Creations.">
+  <meta property="og:title" content="About UX90 Creations | Digital Consultancy for New Businesses in Hialeah, FL">
+  <meta property="og:description" content="Meet UX90 Creations, a bilingual Hialeah consultancy helping new businesses launch a website, a Google Business Profile and marketing campaigns.">
   <meta property="og:image" content="https://ux90.dev/images/logo.png">
-
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://ux90.dev/about.html">
-  <meta name="twitter:title" content="About UX90 Creations | Miami & Hialeah Digital Agency">
-  <meta name="twitter:description" content="Bilingual web, SEO, app, and UX/UI partner for local businesses across Miami-Dade.">
+  <meta name="twitter:title" content="About UX90 Creations | Digital Consultancy for New Businesses in Hialeah, FL">
+  <meta name="twitter:description" content="Meet UX90 Creations, a bilingual Hialeah consultancy helping new businesses launch a website, a Google Business Profile and marketing campaigns.">
   <meta name="twitter:image" content="https://ux90.dev/images/logo.png">
-
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles/main.css">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AboutPage",
     "name": "About UX90 Creations",
     "url": "https://ux90.dev/about.html",
-    "description": "Background, process, and capabilities of UX90 Creations, a digital agency serving Miami and Hialeah.",
+    "description": "Meet UX90 Creations, a bilingual Hialeah consultancy helping new businesses launch a website, a Google Business Profile and marketing campaigns.",
     "mainEntity": {
       "@type": "Organization",
       "name": "UX90 Creations",
@@ -45,129 +45,174 @@
   </script>
 </head>
 <body>
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Main navigation / Navegación principal">
     <div class="nav-container">
       <div class="nav-brand">
-        <a href="/"><img src="images/logo.png" alt="UX90 Creations Logo" class="brand-logo" width="60" height="60"></a>
+        <a href="index.html"><img src="images/logo.png" alt="UX90 Creations" class="brand-logo" width="60" height="60"></a>
         <div class="brand-text">
-          <h2 class="brand-name">UX90 Creations</h2>
-          <span class="brand-tagline">Digital Agency</span>
+          <h2 class="brand-name" data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h2>
+          <span class="brand-tagline" data-en="Business Launch Consulting" data-es="Consultoría para negocios nuevos">Business Launch Consulting</span>
         </div>
       </div>
       <div class="language-switcher">
-        <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
-        <button class="lang-btn" onclick="switchLanguage('es')">ES</button>
+        <button type="button" class="lang-btn active" onclick="switchLanguage('en')" data-en="EN" data-es="EN">EN</button>
+        <button type="button" class="lang-btn" onclick="switchLanguage('es')" data-en="ES" data-es="ES">ES</button>
       </div>
       <div class="nav-menu" id="navMenu">
-        <a class="nav-link" href="index.html#services">Services</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="case-studies.html">Case Studies</a>
-        <a class="nav-link" href="index.html#contact">Contact</a>
-        <a class="cta-nav" href="index.html#whatsapp-btn">Get Quote</a>
+        <a href="index.html" class="nav-link" data-en="Home" data-es="Inicio">Home</a>
+        <a href="index.html#services" class="nav-link" data-en="Services" data-es="Servicios">Services</a>
+        <a href="index.html#process" class="nav-link" data-en="How it works" data-es="Cómo funciona">How it works</a>
+        <a href="about.html" class="nav-link" data-en="About" data-es="Nosotros">About</a>
+        <a href="index.html#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="index.html#contact" class="cta-nav" data-en="Free consultation" data-es="Consulta gratis">Free consultation</a>
       </div>
-      <div class="hamburger" id="hamburger">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu / Menú" aria-controls="navMenu" style="background: transparent; border: 0; padding: 0">
         <span></span>
         <span></span>
         <span></span>
-      </div>
+      </button>
     </div>
   </nav>
 
   <main class="container">
-    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb / Ruta de navegación">
       <ol>
-        <li><a href="/">Home</a></li>
-        <li aria-current="page">About</li>
+        <li><a href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+        <li aria-current="page" data-en="About" data-es="Nosotros">About</li>
       </ol>
     </nav>
 
     <section class="hero page-hero">
-      <h1>About UX90 Creations</h1>
-      <p>UX90 Creations is a bilingual digital agency helping Miami and Hialeah businesses launch clearer websites, stronger local visibility, and product experiences that are easier to use and easier to grow.</p>
-      <div class="page-meta">
-        <div class="page-meta-item"><i class="fas fa-calendar"></i><span><strong>Updated:</strong> May 7, 2026</span></div>
-        <div class="page-meta-item"><i class="fas fa-location-dot"></i><span><strong>Based in:</strong> Hialeah, Miami-Dade, FL</span></div>
-        <div class="page-meta-item"><i class="fas fa-language"></i><span><strong>Languages:</strong> English and Spanish</span></div>
+      <h1 data-en="About UX90 Creations" data-es="Sobre UX90 Creations">About UX90 Creations</h1>
+      <p data-en="We help new businesses in Miami-Dade get found and win their first customers." data-es="Ayudamos a negocios nuevos en Miami-Dade a darse a conocer y conseguir sus primeros clientes.">We help new businesses in Miami-Dade get found and win their first customers.</p>
+    </section>
+
+    <section class="about-section">
+      <div class="section-header">
+        <h2 data-en="Who we are" data-es="Quiénes somos">Who we are</h2>
+      </div>
+      <div class="about-text">
+        <p data-en="We’re a digital consultancy based in Hialeah, Florida. We’ve been working since 2020 and now focus entirely on businesses that are just starting." data-es="Somos una consultoría digital de Hialeah, Florida. Trabajamos desde 2020 y ahora nos dedicamos por completo a negocios que están empezando.">We’re a digital consultancy based in Hialeah, Florida. We’ve been working since 2020 and now focus entirely on businesses that are just starting.</p>
       </div>
     </section>
 
     <section class="about-section">
       <div class="section-header">
-        <span class="eyebrow">Who We Are</span>
-        <h2>Founder-led delivery with a practical operating model</h2>
-        <p>We keep the agency deliberately compact so strategy, design, development, and delivery stay connected from kickoff to launch.</p>
+        <h2 data-en="Why we work with new businesses" data-es="Por qué trabajamos con negocios nuevos">Why we work with new businesses</h2>
       </div>
-      <div class="about-content">
-        <div class="about-text">
-          <p>Since 2020, UX90 Creations has focused on the work local service businesses actually need: websites that load fast, content structures that answer real questions, analytics that reveal where leads come from, and messaging that works for both English and Spanish-speaking audiences.</p>
-          <p>Our projects usually start with a business problem rather than a design trend. Some clients need a site that finally explains what they do in plain language. Others need technical cleanup, better Google Business Profile alignment, or a product surface that removes friction from onboarding and checkout.</p>
-          <p>That approach is why we combine web design, SEO, UX/UI, e-commerce, desktop, and mobile work inside one operating system. When the same team sees positioning, conversion paths, and technical constraints together, the final product is more coherent and easier to maintain.</p>
-        </div>
-        <div class="about-features">
-          <h4>What clients rely on</h4>
-          <ul class="feature-list">
-            <li><i class="fas fa-check"></i>Bilingual communication for Miami-Dade audiences</li>
-            <li><i class="fas fa-check"></i>Fast turnaround with clearly scoped deliverables</li>
-            <li><i class="fas fa-check"></i>SEO-ready builds with structured data and analytics</li>
-            <li><i class="fas fa-check"></i>Design decisions tied to leads, clarity, and usability</li>
-            <li><i class="fas fa-check"></i>Support for ongoing improvements after launch</li>
-          </ul>
-        </div>
+      <div class="about-text">
+        <p data-en="The first few months can shape how customers find you. You already have a business to run, and learning local search, Google profiles and ads takes time. We set up what you need from the start so customers can find and contact you." data-es="Los primeros meses influyen mucho en cómo te encuentran tus clientes. Ya tienes un negocio que atender, y aprender sobre búsquedas locales, perfiles de Google y anuncios toma tiempo. Desde el principio dejamos listo lo necesario para que tus clientes te encuentren y te contacten.">The first few months can shape how customers find you. You already have a business to run, and learning local search, Google profiles and ads takes time. We set up what you need from the start so customers can find and contact you.</p>
       </div>
     </section>
 
     <section class="services">
       <div class="section-header">
-        <span class="eyebrow">How We Work</span>
-        <h2>A process designed for small and mid-size teams</h2>
-        <p>We keep momentum high by making each step visible and reviewable.</p>
+        <h2 data-en="What we do" data-es="Qué hacemos">What we do</h2>
       </div>
       <div class="story-grid">
         <article class="story-card">
-          <h3>1. Discovery and prioritization</h3>
-          <p>We define audience, location targets, offer positioning, and the actions that matter most: calls, WhatsApp leads, forms, demos, or purchases.</p>
+          <h3><a href="services/web-design-miami.html" data-en="Website on Google" data-es="Sitio web en Google">Website on Google</a></h3>
+          <p data-en="A bilingual website designed for phones and built so Google can find and understand it." data-es="Un sitio bilingüe pensado para celulares y preparado para que Google lo encuentre y entienda qué ofreces.">A bilingual website designed for phones and built so Google can find and understand it.</p>
         </article>
         <article class="story-card">
-          <h3>2. Structure and content</h3>
-          <p>We map pages, FAQs, proof points, service detail, and conversion moments so the content is useful both for human visitors and AI-assisted search systems.</p>
+          <h3><a href="services/google-business-profile-miami.html" data-en="Google Business Profile" data-es="Perfil de Empresa en Google">Google Business Profile</a></h3>
+          <p data-en="We help you set up or claim your profile, verify it and fill it out so customers can find the right details." data-es="Te ayudamos a crear o reclamar tu perfil, verificarlo y completarlo para que tus clientes encuentren la información correcta.">We help you set up or claim your profile, verify it and fill it out so customers can find the right details.</p>
         </article>
         <article class="story-card">
-          <h3>3. Design and build</h3>
-          <p>We execute responsive interfaces, performance-conscious assets, analytics, schema markup, and handoffs that are simple to maintain.</p>
+          <h3><a href="services/marketing-campaigns-miami.html" data-en="Marketing campaigns" data-es="Campañas de marketing">Marketing campaigns</a></h3>
+          <p data-en="Google Ads, Facebook and Instagram ads, or both. We build a page for the ads, track inquiries and send a plain-language monthly report. You pay Google or Meta directly for ads, separately from our fee." data-es="Anuncios en Google, en Facebook e Instagram o en ambos. Creamos una página para la campaña, medimos las consultas y te enviamos un informe mensual fácil de entender. Pagas los anuncios directamente a Google o Meta, por separado de nuestros honorarios.">Google Ads, Facebook and Instagram ads, or both. We build a page for the ads, track inquiries and send a plain-language monthly report. You pay Google or Meta directly for ads, separately from our fee.</p>
+        </article>
+        <article class="story-card">
+          <h3><a href="index.html#services" data-en="Launch Package" data-es="Paquete Lanzamiento">Launch Package</a></h3>
+          <p data-en="We build your website first, then set up your Google profile, then launch your campaign." data-es="Primero creamos tu sitio web, luego configuramos tu perfil en Google y después lanzamos tu campaña.">We build your website first, then set up your Google profile, then launch your campaign.</p>
+        </article>
+        <article class="story-card">
+          <h3><a href="services/seo-miami.html" data-en="Local SEO" data-es="SEO local">Local SEO</a></h3>
+          <p data-en="Already have a website? We help people nearby find your business when they search on Google." data-es="¿Ya tienes un sitio web? Te ayudamos a que las personas de tu zona encuentren tu negocio cuando busquen en Google.">Already have a website? We help people nearby find your business when they search on Google.</p>
         </article>
       </div>
     </section>
 
     <section class="about-section">
       <div class="section-header">
-        <span class="eyebrow">Proof</span>
-        <h2>Recent outcomes</h2>
-        <p>We document projects around metrics that matter to operators, not vanity screenshots.</p>
+        <h2 data-en="How we work" data-es="Cómo trabajamos">How we work</h2>
       </div>
-      <div class="stats-grid">
-        <div class="stat-item"><h4>50+</h4><p>Projects completed since 2020</p></div>
-        <div class="stat-item"><h4>2-6 wks</h4><p>Typical website launch timeline</p></div>
-        <div class="stat-item"><h4>4-10 wks</h4><p>Typical MVP app delivery window</p></div>
-        <div class="stat-item"><h4>EN/ES</h4><p>Bilingual service and content support</p></div>
+      <div class="about-features">
+        <ul class="feature-list">
+          <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="You get a written plan before work starts." data-es="Recibes un plan por escrito antes de que empecemos.">You get a written plan before work starts.</span></li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="We explain each step in plain language." data-es="Te explicamos cada paso con palabras sencillas.">We explain each step in plain language.</span></li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="You own your domain, website, Google profile and ad accounts. Everything is in your name." data-es="Tú eres dueño de tu dominio, tu sitio web, tu perfil en Google y tus cuentas de anuncios. Todo queda a tu nombre.">You own your domain, website, Google profile and ad accounts. Everything is in your name.</span></li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="We measure calls, messages and form submissions to see how many people reach out." data-es="Medimos las llamadas, los mensajes y las consultas por formulario para saber cuántas personas se ponen en contacto contigo.">We measure calls, messages and form submissions to see how many people reach out.</span></li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="We follow Google’s rules, set realistic expectations about rankings and ask only real customers for honest reviews. Google rankings are never guaranteed." data-es="Seguimos las reglas de Google, te explicamos qué puedes esperar en las búsquedas y solo pedimos reseñas sinceras a clientes reales. Las posiciones en Google no se pueden garantizar.">We follow Google’s rules, set realistic expectations about rankings and ask only real customers for honest reviews. Google rankings are never guaranteed.</span></li>
+        </ul>
       </div>
-      <div class="whatsapp-cta section-top-gap">
-        <h3>Need deeper proof before you decide?</h3>
-        <p>Review three detailed delivery examples covering web, SEO, and e-commerce improvements.</p>
-        <a href="case-studies.html" class="whatsapp-btn"><i class="fas fa-file-lines"></i><span>View case studies</span></a>
+    </section>
+
+    <section class="about-section">
+      <div class="section-header">
+        <h2 data-en="Where we work" data-es="Dónde trabajamos">Where we work</h2>
       </div>
+      <div class="about-text">
+        <p data-en="We work in Spanish and English with businesses in Hialeah, Miami and across Miami-Dade. We can also work with you remotely if you’re elsewhere." data-es="Atendemos en español e inglés a negocios en Hialeah, Miami y todo Miami-Dade. Si estás en otro lugar, también podemos trabajar contigo a distancia.">We work in Spanish and English with businesses in Hialeah, Miami and across Miami-Dade. We can also work with you remotely if you’re elsewhere.</p>
+      </div>
+    </section>
+
+    <section class="whatsapp-cta section-top-gap">
+      <h2 data-en="Let’s talk about your business" data-es="Hablemos de tu negocio">Let’s talk about your business</h2>
+      <a href="index.html#contact" class="btn-primary" data-en="Free 30-minute consultation" data-es="Consulta gratis de 30 minutos">Free 30-minute consultation</a>
+      <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" class="whatsapp-btn" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> <span data-en="Message us on WhatsApp" data-es="Escríbenos por WhatsApp">Message us on WhatsApp</span></a>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <img src="images/logo.png" alt="" class="footer-logo" width="72" height="72">
+            <h3 data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h3>
+          </div>
+          <p data-en="UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns." data-es="UX90 Creations es una consultoría digital en Hialeah, Florida. Ayudamos a negocios nuevos a aparecer en Google y conseguir sus primeros clientes con un sitio web, un Perfil de Empresa en Google completo y campañas de marketing enfocadas.">UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns.</p>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Services" data-es="Servicios">Services</h4>
+          <ul>
+            <li><a href="services/web-design-miami.html" data-en="Website on Google" data-es="Sitio web en Google">Website on Google</a></li>
+            <li><a href="services/google-business-profile-miami.html" data-en="Google Business Profile" data-es="Perfil de Empresa en Google">Google Business Profile</a></li>
+            <li><a href="services/marketing-campaigns-miami.html" data-en="Marketing campaigns" data-es="Campañas de marketing">Marketing campaigns</a></li>
+            <li><a href="services/seo-miami.html" data-en="Local SEO" data-es="SEO local">Local SEO</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+          <ul class="contact-details">
+            <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+17869926153" data-en="+1 (786) 992-6153" data-es="+1 (786) 992-6153">+1 (786) 992-6153</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@ux90.dev" data-en="hello@ux90.dev" data-es="hello@ux90.dev">hello@ux90.dev</a></li>
+            <li><i class="fas fa-location-dot" aria-hidden="true"></i> <span data-en="Hialeah, Miami-Dade, FL" data-es="Hialeah, Miami-Dade, FL">Hialeah, Miami-Dade, FL</span></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Follow Us" data-es="Síguenos">Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ux90creations?igsh=eHJ0bmJnOHozdHJ3" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 UX90 Creations. All rights reserved.</p>
-        <p><a href="privacy-policy.html">Privacy Policy</a> | <a href="case-studies.html">Case Studies</a></p>
+        <p data-en="© 2026 UX90 Creations." data-es="© 2026 UX90 Creations.">© 2026 UX90 Creations.</p>
+        <div class="additional-links">
+          <ul>
+            <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+            <li><a href="case-studies.html" data-en="Example plans" data-es="Ejemplos de planes">Example plans</a></li>
+            <li><a href="privacy-policy.html" data-en="Privacy Policy" data-es="Política de privacidad">Privacy Policy</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" defer></script>
-  <script src="scripts/main.js" defer></script>
+  <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <script src="scripts/main.js"></script>
 </body>
 </html>

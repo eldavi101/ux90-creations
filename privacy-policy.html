@@ -4,15 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy | UX90 Creations</title>
-  <meta name="description" content="Privacy Policy for UX90 Creations covering contact requests, analytics, data retention, and communication practices for website visitors and prospects.">
+  <meta name="description" content="Read how UX90 Creations handles contact form submissions, WhatsApp messages and website analytics.">
   <link rel="canonical" href="https://ux90.dev/privacy-policy.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ux90.dev/privacy-policy.html">
   <meta property="og:title" content="Privacy Policy | UX90 Creations">
-  <meta property="og:description" content="How UX90 Creations handles contact form submissions, analytics, and client communications.">
+  <meta property="og:description" content="Read how UX90 Creations handles contact form submissions, WhatsApp messages and website analytics.">
   <meta property="og:image" content="https://ux90.dev/images/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://ux90.dev/privacy-policy.html">
+  <meta name="twitter:title" content="Privacy Policy | UX90 Creations">
+  <meta name="twitter:description" content="Read how UX90 Creations handles contact form submissions, WhatsApp messages and website analytics.">
+  <meta name="twitter:image" content="https://ux90.dev/images/logo.png">
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles/main.css">
   <script type="application/ld+json">
   {
@@ -20,6 +29,7 @@
     "@type": "WebPage",
     "name": "Privacy Policy",
     "url": "https://ux90.dev/privacy-policy.html",
+    "description": "Read how UX90 Creations handles contact form submissions, WhatsApp messages and website analytics.",
     "publisher": {
       "@type": "Organization",
       "name": "UX90 Creations",
@@ -29,77 +39,80 @@
   </script>
 </head>
 <body>
-  <nav class="navbar">
+  <nav class="navbar" aria-label="Main navigation / Navegación principal">
     <div class="nav-container">
       <div class="nav-brand">
-        <a href="/"><img src="images/logo.png" alt="UX90 Creations Logo" class="brand-logo" width="60" height="60"></a>
+        <a href="index.html"><img src="images/logo.png" alt="UX90 Creations" class="brand-logo" width="60" height="60"></a>
         <div class="brand-text">
-          <h2 class="brand-name">UX90 Creations</h2>
-          <span class="brand-tagline">Digital Agency</span>
+          <h2 class="brand-name" data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h2>
+          <span class="brand-tagline" data-en="Business Launch Consulting" data-es="Consultoría para negocios nuevos">Business Launch Consulting</span>
         </div>
       </div>
+      <div class="language-switcher">
+        <button type="button" class="lang-btn active" onclick="switchLanguage('en')" data-en="EN" data-es="EN">EN</button>
+        <button type="button" class="lang-btn" onclick="switchLanguage('es')" data-en="ES" data-es="ES">ES</button>
+      </div>
       <div class="nav-menu" id="navMenu">
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="case-studies.html">Case Studies</a>
-        <a class="nav-link" href="index.html#contact">Contact</a>
+        <a href="index.html" class="nav-link" data-en="Home" data-es="Inicio">Home</a>
+        <a href="index.html#services" class="nav-link" data-en="Services" data-es="Servicios">Services</a>
+        <a href="index.html#process" class="nav-link" data-en="How it works" data-es="Cómo funciona">How it works</a>
+        <a href="about.html" class="nav-link" data-en="About" data-es="Nosotros">About</a>
+        <a href="index.html#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="index.html#contact" class="cta-nav" data-en="Free consultation" data-es="Consulta gratis">Free consultation</a>
       </div>
-      <div class="hamburger" id="hamburger">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu / Menú" aria-controls="navMenu" style="background: transparent; border: 0; padding: 0">
         <span></span>
         <span></span>
         <span></span>
-      </div>
+      </button>
     </div>
   </nav>
 
   <main class="container">
-    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb / Ruta de navegación">
       <ol>
-        <li><a href="/">Home</a></li>
-        <li aria-current="page">Privacy Policy</li>
+        <li><a href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+        <li aria-current="page" data-en="Privacy Policy" data-es="Política de privacidad">Privacy Policy</li>
       </ol>
     </nav>
 
     <section class="hero page-hero">
-      <h1>Privacy Policy</h1>
-      <p>This policy explains what information UX90 Creations collects through this site, why it is collected, and how it is used to respond to project inquiries and improve site performance.</p>
-      <div class="page-meta">
-        <div class="page-meta-item"><i class="fas fa-calendar"></i><span><strong>Effective date:</strong> May 7, 2026</span></div>
-        <div class="page-meta-item"><i class="fas fa-envelope"></i><span><strong>Contact:</strong> hello@ux90.dev</span></div>
-      </div>
+      <h1 data-en="Privacy Policy" data-es="Política de privacidad">Privacy Policy</h1>
+      <p data-en="This policy explains what information we collect and how we use it." data-es="Esta política explica qué información recopilamos y cómo la usamos.">This policy explains what information we collect and how we use it.</p>
     </section>
+    <div class="page-meta">
+      <div class="page-meta-item"><i class="fas fa-calendar" aria-hidden="true"></i> <span data-en="Updated November 26, 2026" data-es="Actualizada el 26 de noviembre de 2026">Updated November 26, 2026</span></div>
+    </div>
 
     <section class="about-section">
       <div class="policy-content">
         <article class="policy-card">
-          <h2>Information we collect</h2>
+          <h2 data-en="Information we collect" data-es="Qué información recopilamos">Information we collect</h2>
           <ul>
-            <li>Name, email address, phone number, service interest, and message details submitted through the contact form.</li>
-            <li>Basic analytics and visit data used to understand how pages perform and where inquiries originate.</li>
-            <li>Communication records when a prospect contacts UX90 Creations through email or WhatsApp.</li>
+            <li data-en="The contact form collects the name, email, phone number, service you’re interested in and message you choose to submit. We use EmailJS to deliver form submissions by email." data-es="El formulario de contacto recopila el nombre, correo, teléfono, servicio que te interesa y mensaje que decidas enviar. Usamos EmailJS para recibir esos mensajes por correo.">The contact form collects the name, email, phone number, service you’re interested in and message you choose to submit. We use EmailJS to deliver form submissions by email.</li>
+            <li data-en="We keep records of conversations when you contact us by email or WhatsApp." data-es="Guardamos un registro de las conversaciones cuando nos contactas por correo o WhatsApp.">We keep records of conversations when you contact us by email or WhatsApp.</li>
+            <li data-en="We may collect basic visit data through tools such as Google Analytics to understand how pages perform and where inquiries come from." data-es="Podemos recopilar datos básicos de las visitas con herramientas como Google Analytics para entender cómo funcionan las páginas y de dónde vienen las consultas.">We may collect basic visit data through tools such as Google Analytics to understand how pages perform and where inquiries come from.</li>
           </ul>
         </article>
         <article class="policy-card">
-          <h2>How we use information</h2>
+          <h2 data-en="How we use information" data-es="Cómo usamos la información">How we use information</h2>
           <ul>
-            <li>To respond to project requests, proposals, support questions, and follow-up messages.</li>
-            <li>To improve website performance, service messaging, and conversion flows.</li>
-            <li>To maintain records of prospective and active client communications.</li>
+            <li data-en="We use it to respond to project requests, prepare proposals, answer support questions and follow up." data-es="La usamos para responder a solicitudes de proyectos, preparar propuestas, resolver dudas de soporte y dar seguimiento.">We use it to respond to project requests, prepare proposals, answer support questions and follow up.</li>
+            <li data-en="We use it to improve the site, explain our services more clearly, make it easier to contact us and keep records of conversations with prospective and current clients." data-es="La usamos para mejorar el sitio, explicar mejor nuestros servicios, facilitar el contacto y llevar un registro de las conversaciones con posibles clientes y clientes actuales.">We use it to improve the site, explain our services more clearly, make it easier to contact us and keep records of conversations with prospective and current clients.</li>
           </ul>
         </article>
         <article class="policy-card">
-          <h2>Data sharing and retention</h2>
+          <h2 data-en="Sharing and retention" data-es="Con quién compartimos los datos y cuánto tiempo los guardamos">Sharing and retention</h2>
           <ul>
-            <li>UX90 Creations does not sell personal information.</li>
-            <li>Information may be processed by service providers used for contact handling, analytics, or email delivery.</li>
-            <li>Inquiry records are retained only as long as reasonably necessary for sales, support, compliance, or bookkeeping purposes.</li>
+            <li data-en="We do not sell personal information. Providers that help us handle messages, deliver email or analyze visits may process the information." data-es="No vendemos información personal. Los proveedores que nos ayudan a gestionar mensajes, enviar correos o analizar las visitas pueden procesar esa información.">We do not sell personal information. Providers that help us handle messages, deliver email or analyze visits may process the information.</li>
+            <li data-en="We keep inquiry records only as long as reasonably necessary for sales, support, compliance or bookkeeping." data-es="Guardamos las consultas solo durante el tiempo razonablemente necesario para ventas, soporte, cumplimiento de obligaciones o contabilidad.">We keep inquiry records only as long as reasonably necessary for sales, support, compliance or bookkeeping.</li>
           </ul>
         </article>
         <article class="policy-card">
-          <h2>Your choices</h2>
+          <h2 data-en="Your choices" data-es="Tus opciones">Your choices</h2>
           <ul>
-            <li>You may request access, correction, or deletion of your inquiry data by emailing hello@ux90.dev.</li>
-            <li>You can avoid submitting personal information by not using the contact form or direct messaging channels.</li>
-            <li>If analytics cookies are introduced in the future, this policy should be updated to reflect those controls.</li>
+            <li><span data-en="To ask to see, correct or delete your inquiry data, email" data-es="Para solicitar acceso a los datos de tu consulta, corregirlos o borrarlos, escríbenos a">To ask to see, correct or delete your inquiry data, email</span> <a href="mailto:hello@ux90.dev" data-en="hello@ux90.dev" data-es="hello@ux90.dev">hello@ux90.dev</a><span data-en="." data-es=".">.</span></li>
+            <li data-en="It’s up to you whether to share personal information through the form, email or WhatsApp. If we add analytics cookies, we’ll update this policy to explain your choices." data-es="Tú decides si compartes información personal por el formulario, por correo o por WhatsApp. Si incorporamos cookies de análisis, actualizaremos esta política para explicarte qué opciones tienes.">It’s up to you whether to share personal information through the form, email or WhatsApp. If we add analytics cookies, we’ll update this policy to explain your choices.</li>
           </ul>
         </article>
       </div>
@@ -108,12 +121,53 @@
 
   <footer class="footer">
     <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <img src="images/logo.png" alt="" class="footer-logo" width="72" height="72">
+            <h3 data-en="UX90 Creations" data-es="UX90 Creations">UX90 Creations</h3>
+          </div>
+          <p data-en="UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns." data-es="UX90 Creations es una consultoría digital en Hialeah, Florida. Ayudamos a negocios nuevos a aparecer en Google y conseguir sus primeros clientes con un sitio web, un Perfil de Empresa en Google completo y campañas de marketing enfocadas.">UX90 Creations is a digital consultancy in Hialeah, Florida. We help new businesses get found on Google and win their first customers with a website, a complete Google Business Profile and focused marketing campaigns.</p>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Services" data-es="Servicios">Services</h4>
+          <ul>
+            <li><a href="services/web-design-miami.html" data-en="Website on Google" data-es="Sitio web en Google">Website on Google</a></li>
+            <li><a href="services/google-business-profile-miami.html" data-en="Google Business Profile" data-es="Perfil de Empresa en Google">Google Business Profile</a></li>
+            <li><a href="services/marketing-campaigns-miami.html" data-en="Marketing campaigns" data-es="Campañas de marketing">Marketing campaigns</a></li>
+            <li><a href="services/seo-miami.html" data-en="Local SEO" data-es="SEO local">Local SEO</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+          <ul class="contact-details">
+            <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+17869926153" data-en="+1 (786) 992-6153" data-es="+1 (786) 992-6153">+1 (786) 992-6153</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@ux90.dev" data-en="hello@ux90.dev" data-es="hello@ux90.dev">hello@ux90.dev</a></li>
+            <li><i class="fas fa-location-dot" aria-hidden="true"></i> <span data-en="Hialeah, Miami-Dade, FL" data-es="Hialeah, Miami-Dade, FL">Hialeah, Miami-Dade, FL</span></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 data-en="Follow Us" data-es="Síguenos">Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ux90creations?igsh=eHJ0bmJnOHozdHJ3" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 UX90 Creations. All rights reserved.</p>
+        <p data-en="© 2026 UX90 Creations." data-es="© 2026 UX90 Creations.">© 2026 UX90 Creations.</p>
+        <div class="additional-links">
+          <ul>
+            <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+            <li><a href="case-studies.html" data-en="Example plans" data-es="Ejemplos de planes">Example plans</a></li>
+            <li><a href="privacy-policy.html" data-en="Privacy Policy" data-es="Política de privacidad">Privacy Policy</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="scripts/main.js" defer></script>
+  <a href="https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <script src="scripts/main.js"></script>
 </body>
 </html>
