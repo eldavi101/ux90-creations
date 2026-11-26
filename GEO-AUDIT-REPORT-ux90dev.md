@@ -109,7 +109,7 @@ The good news: **the fixes are mostly free and implementable in days, not months
 
 ## Contact
 
-- Email: hello@ux90.dev | Phone: +1 (786) 992-6153
+- Email: machindavid2@gmail.com | Phone: +1 (786) 992-6153
 - Location: Hialeah, Miami-Dade, FL
 - Languages: English, Spanish
 - Founded: 2020
@@ -155,7 +155,7 @@ This is the **single largest drag** on the GEO Score. It is also the easiest to 
 
 #### Critical Content Issues
 
-**Gmail contact address.** The public-facing email is `machindavid2@gmail.com`. For a web design agency selling professional services, this directly undermines credibility. Switch to `hello@ux90.dev` or `contact@ux90.dev`.
+**Gmail contact address.** The public-facing email is `machindavid2@gmail.com`. For a web design agency selling professional services, this directly undermines credibility. Switch to `machindavid2@gmail.com` or `contact@ux90.dev`.
 
 **About page returns 404.** `/about.html` does not exist. The About page is the most important E-E-A-T page on any agency site — it establishes who is behind the work, what their credentials are, and why clients should trust them.
 
@@ -272,7 +272,7 @@ Replace the current LocalBusiness block with this corrected version:
     "height": 60
   },
   "telephone": "+1-786-992-6153",
-  "email": "hello@ux90.dev",
+  "email": "machindavid2@gmail.com",
   "foundingDate": "2020",
   "address": {
     "@type": "PostalAddress",
@@ -387,7 +387,7 @@ Replace the current LocalBusiness block with this corrected version:
 | 6 | Fix LocalBusiness schema: correct @type, fix `areaServed`, add `logo`/`foundingDate`, fix `hasOfferCatalog`, expand `sameAs` | 1 hr | +2 pts |
 | 7 | Remove deprecated HowTo schema from homepage | 15 min | +1 pt |
 | 8 | Add `lang="en"` to `<html>` tag | 5 min | Technical |
-| 9 | Replace `machindavid2@gmail.com` with branded `hello@ux90.dev` email | 30 min | Trust |
+| 9 | Replace `machindavid2@gmail.com` with branded `machindavid2@gmail.com` email | 30 min | Trust |
 | 10 | Create privacy policy page at `/privacy-policy.html` | 1 hr | Legal/Trust |
 
 **Estimated score after Phase 1: ~47/100 (Fair)**

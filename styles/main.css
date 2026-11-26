@@ -1383,6 +1383,207 @@ main .hero {
     color: var(--text-white);
 }
 
+
+.case-grid,
+.case-features {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.case-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.case-card,
+.case-feature {
+    padding: clamp(1rem, 2vw, 1.5rem);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    background: var(--bg-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.case-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.case-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(1.25rem, 4vw, 3rem);
+    align-items: center;
+}
+
+.case-card img,
+.case-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.case-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.case-content :is(h3, h4, p, ul) {
+    margin: 0;
+}
+
+.case-content ul {
+    padding-inline-start: 1.25rem;
+}
+
+.case-label {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.case-result {
+    display: flex;
+    align-items: baseline;
+    gap: 0.65rem;
+    padding: 0.8rem;
+    border-inline-start: 3px solid var(--success-color);
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--success-color) 13%, var(--bg-primary));
+    color: var(--text-primary);
+    font-size: 0.92rem;
+}
+
+.case-card .service-btn {
+    margin-top: auto;
+}
+
+.case-all {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.contact-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 52rem;
+    margin-inline: auto;
+}
+
+.contact-action {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 88px;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-action:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.contact-action:focus-visible {
+    outline: 3px solid var(--text-white);
+    outline-offset: 4px;
+}
+
+.contact-action--primary {
+    grid-column: 1 / -1;
+    border-color: transparent;
+    background: linear-gradient(135deg, var(--primary-dark), var(--secondary-color));
+    background-image: linear-gradient(135deg, var(--primary-dark), color-mix(in srgb, var(--secondary-color) 72%, var(--bg-darker)));
+    color: var(--text-white);
+}
+
+.contact-action-icon {
+    display: grid;
+    flex: 0 0 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--primary-light) 18%, transparent);
+    color: var(--primary-color);
+    font-size: 1.15rem;
+}
+
+.contact-action--primary .contact-action-icon {
+    background: rgb(255 255 255 / 0.18);
+    color: inherit;
+}
+
+.contact-action-copy {
+    display: grid;
+    overflow-wrap: anywhere;
+}
+
+.contact-action-title {
+    font-weight: 700;
+}
+
+.contact-hint {
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+}
+
+.contact-location {
+    margin: 1.5rem auto 0;
+    color: var(--text-white);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.contact-cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.launch-package .btn-outline-light {
+    border: 1px solid var(--text-white);
+    background: transparent;
+    color: var(--text-white);
+}
+
+.launch-package .btn-outline-light:hover {
+    background: var(--text-white);
+    color: var(--primary-dark);
+}
+
+.social-links {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.social-links a {
+    flex: 0 0 44px;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+@media (min-width: 969px) {
+    .navbar .nav-menu {
+        gap: clamp(0.65rem, 1.5vw, 1.5rem);
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     .service-step,
     .industry-chips i,
@@ -1397,6 +1598,11 @@ main .hero {
 }
 
 @media (max-width: 968px) {
+    .case-grid,
+    .case-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
     .process-steps,
     .consulting-home .services-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1444,6 +1650,7 @@ main .hero {
 }
 
 @media (max-width: 600px) {
+    .contact-actions,
     .process-steps {
         grid-template-columns: 1fr;
     }
@@ -1688,8 +1895,8 @@ main .hero {
         --border-color: #374151;
         --border-light: #2d3748;
     }
+}
 
-    .navbar {
 /* Language-specific styles */
 /* Placeholder removed earlier to avoid empty rulesets */
 
@@ -1754,6 +1961,7 @@ main .hero {
     object-fit: contain;
 }
 
+@media (prefers-color-scheme: dark) {
     .service-card {
         background: var(--bg-primary);
         border-color: var(--border-color);
@@ -1761,3 +1969,46 @@ main .hero {
 }
 
 /* Language-specific styles placeholder removed to avoid empty rulesets */
+
+/* === Inner page hero fix (2026-11) ===
+   .page-hero inherited .hero's full-height flex row, which split the h1 and
+   its paragraph into side-by-side columns with grey text on the gradient. */
+main .hero.page-hero {
+    display: block;
+    min-height: 0;
+    margin-top: 0.5rem;
+    padding: clamp(2.25rem, 6vw, 4rem) clamp(1.25rem, 5vw, 3.5rem);
+    border-radius: var(--radius-xl);
+    background-attachment: scroll;
+}
+
+main .hero.page-hero h1 {
+    max-width: 22ch;
+    margin-bottom: 1rem;
+    font-size: clamp(2rem, 4.5vw, 3.25rem);
+    line-height: 1.15;
+}
+
+main .hero.page-hero p {
+    max-width: 68ch;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+    line-height: 1.65;
+}
+
+main .hero.page-hero .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.75rem;
+}
+
+main .hero.page-hero .page-meta {
+    margin-top: 1.5rem;
+}
+
+main .hero.page-hero > * {
+    position: relative;
+    z-index: 2;
+}

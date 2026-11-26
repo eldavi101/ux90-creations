@@ -13,13 +13,19 @@
 ## Trust pages
 
 - [About UX90 Creations](https://ux90.dev/about.html) — Who we are and how we work.
-- [Example launch plans](https://ux90.dev/case-studies.html) — Illustrative plans for new businesses.
+- [Success stories](https://ux90.dev/case-studies.html) — Websites we built for three South Florida businesses that now receive calls from customers who find them on Google.
 - [Privacy Policy](https://ux90.dev/privacy-policy.html) — How we handle inquiries and website analytics.
+
+## Websites featured in our success stories
+
+- [Machin Nursery Farms](https://www.machinnurseryfarms.com)
+- [Island Tiki Huts](https://islandtikihuts.com)
+- [Machin Solutions](https://machinsolutions.com)
 
 ## Contact
 
 - [Free 30-minute consultation](https://ux90.dev/#contact)
-- Email: hello@ux90.dev
+- Email: machindavid2@gmail.com
 - Phone: +1 (786) 992-6153
 - [WhatsApp](https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios)
 - Area: Hialeah, Miami and Miami-Dade, Florida. Remote consultations are available elsewhere.
