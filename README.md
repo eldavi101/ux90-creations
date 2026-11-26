@@ -12,6 +12,8 @@ The site uses plain HTML, CSS and JavaScript. Put paired `data-en` and `data-es`
 
 ## Local preview
 
+After editing any English page, run `python tools/build_es.py` and commit the regenerated `es/` folder. Spanish copy lives in `data-es` / `data-es-*` attributes on the English pages. The generator also updates the language alternates and `sitemap.xml`.
+
 Run from the repository root:
 
 ```sh

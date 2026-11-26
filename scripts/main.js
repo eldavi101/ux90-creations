@@ -228,10 +228,8 @@ const translations = {
     }
 };
 
-// Current language (default: English) with persistence
-let currentLanguage = (typeof window !== 'undefined' && window.localStorage)
-    ? (localStorage.getItem('ux90_lang') || 'en')
-    : 'en';
+// Use the language of the static page.
+let currentLanguage = document.documentElement.lang.startsWith('es') ? 'es' : 'en';
 
 // DOM Elements
 const hamburger = document.getElementById('hamburger');
@@ -244,8 +242,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 function initializeApp() {
-    // Set initial language (persisted or default)
-    switchLanguage(currentLanguage);
+    document.body.dataset.lang = currentLanguage;
     
     // Initialize navigation
     initializeNavigation();
@@ -267,11 +264,7 @@ function initializeApp() {
 function switchLanguage(lang) {
     currentLanguage = lang;
     document.body.setAttribute('data-lang', lang);
-    // Update <html lang="..."> for SEO/a11y and persist preference
-    try {
-        document.documentElement.setAttribute('lang', lang);
-        if (window?.localStorage) localStorage.setItem('ux90_lang', lang);
-    } catch {}
+    document.documentElement.lang = lang;
     
     // Update language buttons
     const langButtons = document.querySelectorAll('.lang-btn');
@@ -727,5 +720,5 @@ window.addEventListener('error', (event) => {
     // You could send this to an error tracking service
 });
 
-// Expose functions to global scope for HTML onclick handlers
+// Keep the language helper available to callers.
 window.switchLanguage = switchLanguage;

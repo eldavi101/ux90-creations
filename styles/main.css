@@ -2012,3 +2012,96 @@ main .hero.page-hero > * {
     position: relative;
     z-index: 2;
 }
+
+/* Google Business Profile guide */
+.guide-article {
+    max-width: 72ch;
+    margin: 0 auto 4rem;
+}
+
+.guide-article .about-section {
+    padding: 1.5rem 0;
+}
+
+.guide-toc {
+    margin: 2rem 0;
+    padding: 1rem 1.5rem;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+}
+
+.guide-toc ul,
+.guide-steps {
+    padding-inline-start: 1.5rem;
+}
+
+.guide-steps > li + li,
+.guide-article details + details {
+    margin-top: 1rem;
+}
+
+.guide-toc a,
+.guide-article p a,
+.service-resources a,
+#guides a {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* Static language selector links */
+.lang-btn {
+    display: inline-flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 0.8333rem;
+    text-decoration: none;
+    line-height: normal;
+}
+
+/* === Nav fit for longer Spanish labels (2026-11) === */
+.nav-link,
+.cta-nav,
+.lang-btn {
+    white-space: nowrap;
+}
+
+@media (min-width: 969px) {
+    .brand-name,
+    .brand-tagline {
+        white-space: nowrap;
+    }
+}
+
+@media (min-width: 969px) and (max-width: 1440px) {
+    .nav-container { gap: 1rem; }
+    .nav-menu { gap: 1.1rem; }
+    .nav-link { font-size: 0.95rem; }
+    .cta-nav { padding-left: 1rem; padding-right: 1rem; }
+}
+
+@media (min-width: 969px) and (max-width: 1280px) {
+    .brand-tagline { display: none; }
+    .nav-menu { gap: 0.85rem; }
+    .nav-link { font-size: 0.9rem; }
+}
+
+@media (min-width: 969px) {
+    .brand-tagline { font-size: 0.62rem; letter-spacing: 0.03em; }
+    .nav-menu { gap: 1rem; }
+    .nav-link { font-size: 0.93rem; }
+}
+
+@media (min-width: 969px) and (max-width: 1280px) {
+    .brand-logo { width: 44px; height: 44px; }
+    .brand-name { font-size: 1.2rem; }
+    .nav-menu { gap: 0.7rem; }
+    .nav-link { font-size: 0.86rem; }
+    .cta-nav { padding: 0.55rem 0.8rem; font-size: 0.86rem; }
+    .lang-btn { padding: 0.3rem 0.55rem; }
+}
+
+@media (min-width: 969px) and (max-width: 1060px) {
+    .nav-menu > .nav-link:first-child { display: none; }
+}
+
+.page-breadcrumb { margin-top: 112px; }

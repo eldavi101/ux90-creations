@@ -10,13 +10,17 @@
 - [Local SEO](https://ux90.dev/services/seo-miami.html) — Help for businesses with an existing website that want to be found in local Google searches.
 - [Launch Package](https://ux90.dev/#services) — Combines the three launch services in order: website, Google Business Profile, then campaign.
 
+## Guides
+
+- [How to get your business on Google and Google Maps](https://ux90.dev/guides/how-to-get-your-business-on-google.html) — Free guide to claiming, verifying and maintaining a profile and helping Google discover your website.
+
 ## Trust pages
 
 - [About UX90 Creations](https://ux90.dev/about.html) — Who we are and how we work.
-- [Success stories](https://ux90.dev/case-studies.html) — Websites we built for three South Florida businesses that now receive calls from customers who find them on Google.
+- [Success stories](https://ux90.dev/case-studies.html) — Websites we built for South Florida businesses.
 - [Privacy Policy](https://ux90.dev/privacy-policy.html) — How we handle inquiries and website analytics.
 
-## Websites featured in our success stories
+## Featured websites
 
 - [Machin Nursery Farms](https://www.machinnurseryfarms.com)
 - [Island Tiki Huts](https://islandtikihuts.com)
@@ -30,3 +34,15 @@
 - [WhatsApp](https://wa.me/17869926153?text=Hola%2C%20tengo%20un%20negocio%20nuevo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios)
 - Area: Hialeah, Miami and Miami-Dade, Florida. Remote consultations are available elsewhere.
 - Languages: English and Spanish.
+
+## Español
+
+- [Inicio](https://ux90.dev/es/)
+- [Sitio web en Google](https://ux90.dev/es/services/web-design-miami.html)
+- [Perfil de Empresa en Google](https://ux90.dev/es/services/google-business-profile-miami.html)
+- [Campañas de marketing](https://ux90.dev/es/services/marketing-campaigns-miami.html)
+- [SEO local](https://ux90.dev/es/services/seo-miami.html)
+- [Nosotros](https://ux90.dev/es/about.html)
+- [Casos de éxito](https://ux90.dev/es/case-studies.html)
+- [Política de privacidad](https://ux90.dev/es/privacy-policy.html)
+- [Cómo poner tu negocio en Google y Google Maps](https://ux90.dev/es/guides/how-to-get-your-business-on-google.html)
